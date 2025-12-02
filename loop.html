@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Number List 1-50 </title>
+</head>
+<body onload="showNumbers();">
+
+<div style="display: flex; gap: 30px;">
+  <div>
+    <h2>Numbers 1 to 50 using <span style="color: rgb(104, 104, 221);">For Loop</span></h2>
+    <p id="forLoop"></p>
+  </div>
+  <div>
+    <h2>Numbers 1 to 50 using <span style="color: blue;">While Loop</span></h2>
+    <p id="whileLoop"></p>
+  </div>
+</div>
+
+<script>
+function showNumbers() {
+  // FOR loop
+  let forResult = '';
+  for(let i = 1; i <= 50; i++){
+    forResult += i + '<br>';
+  }
+  document.getElementById('forLoop').innerHTML = forResult;
+
+  // WHILE loop
+  let j = 1;
+  let whileResult = '';
+  while(j <= 50){
+    whileResult += j + '<br>';
+    j++;
+  }
+  document.getElementById('whileLoop').innerHTML = whileResult;
+}
+</script>
+
+</body>
+</html>
